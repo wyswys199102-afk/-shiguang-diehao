@@ -1,8 +1,8 @@
 {
-  "version": "1.14.0",
-  "downloadUrl": "https://github.com/wyswys199102-afk/-shiguang-diehao/releases/download/v1.14.0/ShiguangDiehao.exe",
-  "sha256": "c3d82a5e9c317b19629e2b03ae08f450f9b228a9a44bea9680395b9313370405",
+  "version": "1.15.0",
+  "downloadUrl": "https://github.com/wyswys199102-afk/-shiguang-diehao/releases/download/v1.15.0/ShiguangDiehao.exe",
+  "sha256": "ba657b29b0ffe002b8a400f418804e201ea861e11854eaa16d216fae3b039b18",
   "file": "ShiguangDiehao.exe",
-  "notes": "v1.14.0性能修复:单实例锁/重复标签去重/保活3页/轻启动/状态卡折叠",
-  "bytes": 74304130
+  "notes": "v1.15.0顶部新增Vidu图生视频网页标签+剪映本地客户端入口,去掉WorkBuddy入口(客户端不动)",
+  "bytes": 74303060
 }
