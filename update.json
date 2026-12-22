@@ -1,8 +1,8 @@
 {
-  "version": "1.13.0",
-  "downloadUrl": "https://github.com/wyswys199102-afk/-shiguang-diehao/releases/download/v1.13.0/ShiguangDiehao.exe",
-  "sha256": "aed1a1877d7c2eba24d6439a39ffe1058cd43d8f15be4ad5c1a7d6aa7db6772a",
+  "version": "1.14.0",
+  "downloadUrl": "https://github.com/wyswys199102-afk/-shiguang-diehao/releases/download/v1.14.0/ShiguangDiehao.exe",
+  "sha256": "c3d82a5e9c317b19629e2b03ae08f450f9b228a9a44bea9680395b9313370405",
   "file": "ShiguangDiehao.exe",
-  "notes": "v1.13.0 Tailscale远程执行器：只绑Tailscale私网地址18766/一次性配对码换令牌只存哈希/截屏窗口UI树鼠标键盘文件进程命令体检卸载/只读免确认普通逐次确认或限时授权删除卸载每次双确认/凭证类拒绝/审计日志/紧急停止Ctrl+Alt+Shift+Backspace；含v1.12 GUI全控",
-  "bytes": 74299777
+  "notes": "v1.14.0性能修复:单实例锁/重复标签去重/保活3页/轻启动/状态卡折叠",
+  "bytes": 74304130
 }
