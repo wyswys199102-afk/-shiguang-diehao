@@ -1,8 +1,7 @@
 {
-  "version": "1.15.0",
-  "downloadUrl": "https://github.com/wyswys199102-afk/-shiguang-diehao/releases/download/v1.15.0/ShiguangDiehao.exe",
-  "sha256": "ba657b29b0ffe002b8a400f418804e201ea861e11854eaa16d216fae3b039b18",
-  "file": "ShiguangDiehao.exe",
-  "notes": "v1.15.0顶部新增Vidu图生视频网页标签+剪映本地客户端入口,去掉WorkBuddy入口(客户端不动)",
-  "bytes": 74303060
+ "version": "1.16.0",
+ "downloadUrl": "https://github.com/wyswys199102-afk/-shiguang-diehao/releases/download/v1.16.0/ShiguangDiehao.exe",
+ "sha256": "5cac7e8861c7892bc6d1aff9648749d22ed533c50491e5ef40cff9a7d6979725",
+ "bytes": 74307923,
+ "notes": "工具随时调用面板+收藏置顶，手动更新不打扰，Muse协调层串联各系统"
 }
