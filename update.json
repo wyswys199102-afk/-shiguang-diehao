@@ -1,8 +1,8 @@
 {
-  "version": "1.5.0",
-  "downloadUrl": "https://github.com/wyswys199102-afk/-shiguang-diehao/releases/download/v1.5.0/ShiguangDiehao.exe",
-  "sha256": "612927d9e61bb4008351588d7b7db011f2412cbe9ba1d9c83a5c5d21f1c653a3",
+  "version": "1.7.0",
+  "downloadUrl": "https://github.com/wyswys199102-afk/-shiguang-diehao/releases/download/v1.7.0/ShiguangDiehao.exe",
+  "sha256": "d8d9dfb4e0e8e4ea280e7cfcf637c43ee1095145c8e15286acd3353d22dfe205",
   "file": "ShiguangDiehao.exe",
-  "notes": "v1.5.0",
-  "bytes": 74271688
+  "notes": "v1.7.0 去左侧账号卡片列，顶部标签直接挂平台网址（抖音/小红书/歌歌AI/汽水音乐/闲鱼/GitHub/Temu），登录一次留存，WorkBuddy改本地客户端入口",
+  "bytes": 74279567
 }
