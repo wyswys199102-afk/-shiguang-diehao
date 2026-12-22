@@ -1,7 +1,8 @@
 {
- "version": "1.16.0",
- "downloadUrl": "https://github.com/wyswys199102-afk/-shiguang-diehao/releases/download/v1.16.0/ShiguangDiehao.exe",
- "sha256": "5cac7e8861c7892bc6d1aff9648749d22ed533c50491e5ef40cff9a7d6979725",
- "bytes": 74307923,
- "notes": "工具随时调用面板+收藏置顶，手动更新不打扰，Muse协调层串联各系统"
+  "version": "1.17.0",
+  "downloadUrl": "https://github.com/wyswys199102-afk/-shiguang-diehao/releases/download/v1.17.0/ShiguangDiehao.exe",
+  "sha256": "148339b534a89ff4f1e53e31c7e745d39ffbb1237f942f9651913b2fcf8159af",
+  "file": "ShiguangDiehao.exe",
+  "notes": "始终授权普通动作可一键撤销+开机自启执行器自动开启+防锁屏+前台校验+轻量模式+额度台账+验收包，危险双确认",
+  "bytes": 74309710
 }
