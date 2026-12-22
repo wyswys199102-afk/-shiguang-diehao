@@ -1,8 +1,8 @@
 {
-  "version": "1.7.0",
-  "downloadUrl": "https://github.com/wyswys199102-afk/-shiguang-diehao/releases/download/v1.7.0/ShiguangDiehao.exe",
-  "sha256": "d8d9dfb4e0e8e4ea280e7cfcf637c43ee1095145c8e15286acd3353d22dfe205",
+  "version": "1.13.0",
+  "downloadUrl": "https://github.com/wyswys199102-afk/-shiguang-diehao/releases/download/v1.13.0/ShiguangDiehao.exe",
+  "sha256": "aed1a1877d7c2eba24d6439a39ffe1058cd43d8f15be4ad5c1a7d6aa7db6772a",
   "file": "ShiguangDiehao.exe",
-  "notes": "v1.7.0 去左侧账号卡片列，顶部标签直接挂平台网址（抖音/小红书/歌歌AI/汽水音乐/闲鱼/GitHub/Temu），登录一次留存，WorkBuddy改本地客户端入口",
-  "bytes": 74279567
+  "notes": "v1.13.0 Tailscale远程执行器：只绑Tailscale私网地址18766/一次性配对码换令牌只存哈希/截屏窗口UI树鼠标键盘文件进程命令体检卸载/只读免确认普通逐次确认或限时授权删除卸载每次双确认/凭证类拒绝/审计日志/紧急停止Ctrl+Alt+Shift+Backspace；含v1.12 GUI全控",
+  "bytes": 74299777
 }
